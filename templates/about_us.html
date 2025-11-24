@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <style>
+        /* Add your CSS styles here */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            color: #333;
+        }
+        
+        .team-member {
+            margin-bottom: 20px;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        
+        .team-member h2 {
+            margin: 0;
+            font-size: 20px;
+        }
+        
+        .team-member p {
+            margin: 10px 0;
+        }
+        body {
+            font-family: "Lato", sans-serif;
+          }
+          
+          .sidenav {
+            height: 100%;
+            width: 0;
+            position: fixed;
+            z-index: 1;
+            top: 0;
+            left: 0;
+            background-color: #111;
+            overflow-x: hidden;
+            transition: 0.5s;
+            padding-top: 60px;
+          }
+          
+          .sidenav a {
+            padding: 8px 8px 8px 32px;
+            text-decoration: none;
+            font-size: 25px;
+            color: #818181;
+            display: block;
+            transition: 0.3s;
+          }
+          
+          .sidenav a:hover {
+            color: #f1f1f1;
+          }
+          
+          .sidenav .closebtn {
+            position: absolute;
+            top: 0;
+            right: 25px;
+            font-size: 36px;
+            margin-left: 50px;
+          }
+          
+          @media screen and (max-height: 450px) {
+            .sidenav {padding-top: 15px;}
+            .sidenav a {font-size: 18px;}
+          }
+          h1{
+            font-style: italic;
+            color: #054871;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }
+          </style>
+</head>
+<body>
+    <div id="mySidenav" class="sidenav">
+        <h1>SentiProbes</h3>
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <a href="index.html">Home</a>
+        <a href="project.html">Project Info</a>
+      </div>
+      
+      <!-- <h2>Animated Sidenav Example</h2>
+      <p>Click on the element below to open the side navigation menu.</p> -->
+      <span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776; open</span>
+      
+      <script>
+      function openNav() {
+        document.getElementById("mySidenav").style.width = "250px";
+      }
+      
+      function closeNav() {
+        document.getElementById("mySidenav").style.width = "0";
+      }
+      </script>
+    <div class="container">
+        <h1>About Us</h1>
+        
+        <!-- Team Member 1 -->
+        <div class="team-member">
+            <h2>Rashi Jain</h2>
+            <p>Email: <a href="rashijain1710@gmail.com">rashijain1710@gmail.com</a></p>
+            <p>Rashi is the leader of our team. He brings extensive experience in web design and development.</p>
+        </div>
+        
+        <!-- Team Member 2 -->
+        <div class="team-member">
+            <h2>Sanu Kumar</h2>
+            <p>Email: <a href="sanu848114@gmail.com">sanu848114@gmail.com</a></p>
+            <p>Sanu is our lead designer. He has a keen eye for aesthetics and user experience.</p>
+        </div>
+        
+        <!-- Team Member 3 -->
+        <div class="team-member">
+            <h2>Rahul Patel</h2>
+            <p>Email: <a href="Rahulpatelsprp@gmail.com">Rahulpatelsprp@gmail.com</a></p>
+            <p>Rahul is a front-end developer. He specializes in turning design concepts into responsive web pages.</p>
+        </div>
+        
+        <!-- Team Member 4 -->
+        <div class="team-member">
+            <h2>Saurav Mishra</h2>
+            <p>Email: <a href="sauravmishra662@gmail.com">sauravmishra662@gmail.com</a></p>
+            <p>Saurav is a back-end developer. He work in speech recognition.</p>
+        </div>
+        
+        <!-- Team Member 5 -->
+        <div class="team-member">
+            <h2>Amit Chauhan</h2>
+            <p>Email: <a href="amitchauhan6599@gmail.com">amitchauhan6599@gmail.com</a></p>
+            <p>Amit is our backend developer. He works in speech recognition .</p>
+        </div>
+        
+        <!-- Team Member 6 -->
+        <div class="team-member">
+            <h2>Muskan Rajoriya</h2>
+            <p>Email: <a href="rajoriyamuskan141@gmail.com">rajoriyamuskan141@gmail.com</a></p>
+            <p>Muskan is our backend developer. She works in text recognition part.</p>
+        </div>
+    </div>
+    
+</body>
+</html>
